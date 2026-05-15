@@ -1,0 +1,14 @@
+Dataset Availability Note
+Notice: Due to GitHub's file size limitations, the complete dataset used in this study is hosted in the Releases section of this repository.
+
+How to access the data:
+
+Navigate to the Releases page on the right side of the repository's main page.
+
+Download the Dataset.zip file from the latest release.
+
+Extract the contents of the ZIP file directly into this Dataset/ directory.
+
+Ensure the file structure remains consistent with the descriptions provided in the main README.md.
+
+For any questions regarding data access or preprocessing, please refer to the contact information in the main repository.
